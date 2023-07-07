@@ -1,7 +1,7 @@
 Thanks for checking out Matchmaker! This page is a collection of links for learning more. Please feel free to [contact me](https://www.ssec.wisc.edu/contact-form/?contact-name=Quinn,%20Greg) with any additional questions.
 
-* Poster links
-  * The [SciPy 2023 poster](https://www.ssec.wisc.edu/~gregq/scipy2023/poster.pdf) (and my first attempt at creating a [#betterposter](https://www.youtube.com/watch?v=SYk29tnxASs))
+* Poster PDFs
+  * The [SciPy 2023 poster](https://www.ssec.wisc.edu/~gregq/scipy2023/poster.pdf) itself (my first attempt at creating a [#betterposter](https://www.youtube.com/watch?v=SYk29tnxASs))
   * A recent ["wall of text" poster](https://www.ssec.wisc.edu/~gregq/scipy2023/2022_ams_poster.pdf) with a lot more detail on Matchmaker, from the 2022 AMS Conference on Satellite Meteorology, Oceanography, and Climatology
 * As outlined on the poster, Matchmaker uses 3 stages to assemble multi-sensor satellite datasets:
   * **Orbital simulation** utilities identify when different satellites are able to view the same earth location at the same time
