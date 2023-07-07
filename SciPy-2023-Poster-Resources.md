@@ -10,4 +10,6 @@ Thanks for checking out Matchmaker! This page is a collection of links for learn
     * Collocation tools can be installed on Linux systems via the [Collopak software package](https://www.ssec.wisc.edu/~gregq/collopak/install.html) (which also contains most of the orbital simulation tools)
   * **Match file creation** aligns and aggregates satellite datasets to facilitate easy combined use (via a single NetCDF file that contains data from multiple sensors stored in arrays with common dimensions)
     * This is the purpose of this overarching Matchmaker project, which we are working toward making publicly available on GitHub
-* Some additional links
+* Miscellaneous links
+  * The [NASA VIIRS Atmosphere SIPS](https://sips.ssec.wisc.edu/) project supports Matchmaker development and uses it for data product development, validation, and monitoring
+  * Matchmaker uses Dask Array's [vectorized indexing](https://docs.dask.org/en/stable/generated/dask.array.Array.vindex.html), and we've [contributed a PR](https://github.com/dask/dask/pull/10237) that significantly improves performance for large scale indexing operations
